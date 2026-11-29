@@ -17,4 +17,5 @@ I'm a CyberSecurity Student based in Stevens Point, WI. I love building things w
 ### 📫 Connect with Me
 - **Portfolio:** still working on this...
 - **LinkedIn:** [Michael Scott](www.linkedin.com/in/michael-scott-1b9651217)
-- **Email:** michael.rand.scott@gmail.com
+- **Personal Email:** mscott0566@gmail.com michael.rand.scott@gmail.com
+- **Professional Email:** michael.rand.scott@gmail.com
