@@ -6,7 +6,7 @@ I'm a CyberSecurity Student based in Stevens Point, WI. I love building things w
 ### 🚀 About Me
 - 🔭 I’m currently working on the ins and outs of Ethical Hacking while I navigate this IT - Cybersecurity program. I hope to graduate in the spring of 2027. I'm also a daytime manager of a third party fulfillment warehouse in Downtown Stevens Point.
 - 🌱 I’m currently learning both Ethical Hacking and Palo Alto Next Generation firewalls.
-- 👯 I’m looking to collaborate on pretty much anything!
+- 👯 I’m looking to collaborate on pretty much anything! I'm hopeful to make a successful pivot from the warehouse sector to Information Technology, specifically aiming for the Cybersecurity sector.
 - 💬 Ask me about crowdfunding, Kickstarter fulfillment, third party fulfillment or anything cybersecurity related!
 
 ### 🛠️ Tech Stack & Tools
